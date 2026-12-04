@@ -1,0 +1,5 @@
+*.history
+*.lh
+*.out
+*.exe
+*.code-workspace
